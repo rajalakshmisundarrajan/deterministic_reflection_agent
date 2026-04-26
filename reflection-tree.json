@@ -1,0 +1,23 @@
+{
+  "nodes": [
+    {
+      "id": "START",
+      "type": "start",
+      "text": "Welcome to the reflection agent."
+    },
+    {
+      "id": "Q1",
+      "type": "question",
+      "text": "How are you feeling?",
+      "options": ["Good", "Bad"],
+      "signal": ["axis1:internal"],
+      "parentId": "START"
+    },
+    {
+      "id": "END",
+      "type": "end",
+      "text": "Thank you for your reflection.",
+      "parentId": "Q1"
+    }
+  ]
+}
